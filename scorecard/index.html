@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>The ChiefXO Scorecard</title>
+<style>
+  @page { size: A4; margin: 10mm 12mm 9mm 12mm; }
+  body{font-family:"Archivo",Arial,sans-serif;color:#1F2A44;font-size:10.5px;line-height:1.35;margin:0}
+  h1{font-family:"Lora",Georgia,serif;font-size:23px;margin:0}
+  h2{font-family:"Lora",Georgia,serif;font-size:14.5px;margin:0 0 4px}
+  .eyebrow{font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#A8741A;margin:0 0 6px}
+  .sub{color:#34405E;margin:4px 0 12px;font-size:11.5px}
+  .decision{border:1.5px solid #1F2A44;border-radius:8px;padding:7px 11px;margin-bottom:9px}
+  .decision b{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+  .decision .line{border-bottom:1px dotted #8A90A3;height:17px}
+  .lens{border:1px solid #E3D9C3;border-radius:8px;padding:7px 11px;margin-bottom:6px;background:#FFFDF8}
+  .lens-head{display:flex;justify-content:space-between;align-items:baseline}
+  .lens-head .score{font-size:10.5px;color:#5D6579}
+  .lens-head .score b{color:#1F2A44}
+  ul{margin:4px 0 4px;padding-left:16px;color:#34405E}
+  li{margin:1.5px 0}
+  .flag{font-size:10.5px;color:#A8741A;margin-top:4px}
+  .flag span{border-bottom:1px dotted #8A90A3;display:inline-block;width:68%;height:12px}
+  .verdict{border:1.5px solid #1F2A44;border-radius:8px;padding:10px 12px;margin-top:10px}
+  .boxes{display:flex;gap:16px;margin:6px 0 10px;font-size:12px}
+  .cols{display:flex;gap:14px}
+  .col{flex:1}
+  .col b{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+  .col .line{border-bottom:1px dotted #8A90A3;height:16px}
+  .foot{margin-top:10px;font-size:9.5px;color:#5D6579;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+  <p class="eyebrow">ChiefXO · A decision framework by Alrick Dorett</p>
+  <h1>The ChiefXO Scorecard</h1>
+  <p class="sub">One decision, five pairs of eyes. Score each lens out of 5. A lens you cannot argue is where the risk is hiding. Ten minutes, before you commit.</p>
+
+  <div class="decision"><b>The decision, in one line, with a number and a date</b><div class="line"></div></div>
+
+  <div class="lens">
+    <div class="lens-head"><h2>1 · Finance</h2><span class="score">Score <b>__ / 5</b></span></div>
+    <ul>
+      <li>What does it cost in total, not just in year one, and when does the cash actually move?</li>
+      <li>What does it return, and what has to be true for those numbers to hold?</li>
+      <li>If it fails, what is the maximum we lose, and can we absorb it without a second crisis?</li>
+    </ul>
+    <div class="flag">Red flag to watch: <span></span></div>
+  </div>
+
+  <div class="lens">
+    <div class="lens-head"><h2>2 · Operations</h2><span class="score">Score <b>__ / 5</b></span></div>
+    <ul>
+      <li>Can we deliver this repeatedly, at quality, not just once as a heroic effort?</li>
+      <li>What breaks first if this succeeds beyond plan?</li>
+      <li>What are we stopping or delaying to make room for it?</li>
+    </ul>
+    <div class="flag">Red flag to watch: <span></span></div>
+  </div>
+
+  <div class="lens">
+    <div class="lens-head"><h2>3 · People</h2><span class="score">Score <b>__ / 5</b></span></div>
+    <ul>
+      <li>Who carries this day to day, and have they genuinely agreed, or merely not objected?</li>
+      <li>Who grows from this, and who quietly pays for it?</li>
+      <li>Who was not consulted, and what do they know that we do not?</li>
+    </ul>
+    <div class="flag">Red flag to watch: <span></span></div>
+  </div>
+
+  <div class="lens">
+    <div class="lens-head"><h2>4 · Product</h2><span class="score">Score <b>__ / 5</b></span></div>
+    <ul>
+      <li>Does this make the offer clearer and better, or just bigger?</li>
+      <li>Does it fit the strategy we say we have, or the one we actually follow?</li>
+      <li>What does it make harder to do well later?</li>
+    </ul>
+    <div class="flag">Red flag to watch: <span></span></div>
+  </div>
+
+  <div class="lens">
+    <div class="lens-head"><h2>5 · Customer</h2><span class="score">Score <b>__ / 5</b></span></div>
+    <ul>
+      <li>Would the customer notice, care, and pay, in that order?</li>
+      <li>What evidence do we have, beyond our own hope and one friendly conversation?</li>
+      <li>What does the customer give up, in money, time or trust, if we are wrong?</li>
+    </ul>
+    <div class="flag">Red flag to watch: <span></span></div>
+  </div>
+
+  <div class="verdict">
+    <b style="font-size:11px;letter-spacing:.08em;text-transform:uppercase">Verdict — total __ / 25</b>
+    <div class="boxes"><span>☐ Proceed</span><span>☐ Proceed, with fixes below</span><span>☐ Stop, or not yet</span></div>
+    <div class="cols">
+      <div class="col"><b>Top three issues</b><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="col"><b>Next three actions, with owners</b><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>chiefxo.io · Free to use and share inside your company.</span><span>Work it through with me: dorett.com/booking — the ChiefXO Session, S$300.</span></div>
+</body>
+</html>
